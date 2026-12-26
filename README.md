@@ -58,8 +58,11 @@
 
 <p align="center">
   <strong>📍 Kandy, Sri Lanka</strong> | 
-  <strong>🗓️ Joined: 2024</strong>
+  <strong>🗓️ Joined: 2024</strong><br><br>
+  <strong>I no longer have access to my previous GitHub account. <br>
+    You can also view my earlier projects and repositories on my <a href="https://github.com/Kaveeshamalindi">Previous Profile (@Kaveeshamalindi)</a>.</strong>
 </p>
+
 
 <br>
 
